@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lalibela — Ethiopian Restaurant in Basel</title>
+<meta name="description" content="Lalibela — Ethiopian restaurant in Basel. Injera, shared platters, the coffee ceremony. Order directly from us.">
+<meta property="og:title" content="Lalibela — Ethiopian Restaurant in Basel">
+<meta property="og:description" content="Injera is not a dish. It is the table.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">ላሊበላ</span>
+      <span class="brand-name">Lalibela</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#order" data-i18n="nav.order">Order</a>
+      <a href="#coffee" data-i18n="nav.coffee">Coffee Ceremony</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a href="#visit" data-i18n="nav.visit">Visit</a>
+      <a href="#reserve" data-i18n="nav.reserve">Reserve</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-sep">/</span>
+        <button class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+      <button class="btn btn-primary js-order" data-i18n="nav.cta">Order Direct</button>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="kicker" data-i18n="hero.kicker">Basel · Ethiopian Kitchen</p>
+      <h1 data-i18n="hero.title">Injera is not a dish.<br><em>It is the table.</em></h1>
+      <p class="hero-sub" data-i18n="hero.sub">Ethiopian hospitality in the heart of Basel. Shared platters, slow coffee, and a table that always makes room.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary btn-lg js-order" data-i18n="hero.cta1">Order Direct</button>
+        <a class="btn btn-ghost btn-lg" href="#reserve" data-i18n="hero.cta2">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero-rule" aria-hidden="true"></div>
+  </section>
+
+  <!-- PILLARS -->
+  <section class="section pillars">
+    <div class="wrap">
+      <p class="kicker" data-i18n="pillars.kicker">Three things we do not compromise</p>
+      <h2 class="section-title" data-i18n="pillars.title">The house</h2>
+      <div class="grid-3">
+        <article class="pillar reveal">
+          <span class="pillar-num">01</span>
+          <h3 data-i18n="p1.title">The Injera</h3>
+          <p data-i18n="p1.text">Fermented teff, three days in the making, baked on a clay plate. It is plate, bread and spoon at once.</p>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar-num">02</span>
+          <h3 data-i18n="p2.title">The Coffee Ceremony</h3>
+          <p data-i18n="p2.text">Green beans roasted over charcoal, frankincense in the air, three rounds: Abol, Tona, Baraka.</p>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar-num">03</span>
+          <h3 data-i18n="p3.title">The Sharing</h3>
+          <p data-i18n="p3.text">One platter, many hands. In Ethiopia you do not eat alone — you eat together.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section section-bone menu" id="menu">
+    <div class="wrap">
+      <p class="kicker" data-i18n="menu.kicker">Speisekarte · Menu</p>
+      <h2 class="section-title" data-i18n="menu.title">What is on the table</h2>
+      <p class="section-lead" data-i18n="menu.note">Everything is served with injera. Dishes are made to be shared — order a platter, not a plate.</p>
+      <div id="menu-root" class="menu-root"></div>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="section order" id="order">
+    <div class="wrap">
+      <div class="order-head">
+        <div>
+          <p class="kicker" data-i18n="order.kicker">Direct Ordering</p>
+          <h2 class="section-title" data-i18n="order.title">Order directly from us.</h2>
+          <p class="section-lead" data-i18n="order.text">Pickup, delivery, or order at your table. No marketplace, no commission, no middleman — the money reaches the kitchen.</p>
+        </div>
+        <div class="order-pay">
+          <span data-i18n="order.pay">We accept</span>
+          <div class="pay-row">
+            <span class="pay">TWINT</span>
+            <span class="pay">VISA</span>
+            <span class="pay">MASTERCARD</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3 order-modes">
+        <article class="mode reveal">
+          <h3 data-i18n="order.b1t">Pickup</h3>
+          <p data-i18n="order.b1d">Order ahead, collect at the counter. Ready in about 20 minutes.</p>
+        </article>
+        <article class="mode reveal">
+          <h3 data-i18n="order.b2t">Delivery</h3>
+          <p data-i18n="order.b2d">Within Basel city. Flat fee, no hidden markup on the food.</p>
+        </article>
+        <article class="mode reveal">
+          <h3 data-i18n="order.b3t">At the Table</h3>
+          <p data-i18n="order.b3d">Scan, order, and the kitchen receives it directly — no app install.</p>
+        </article>
+      </div>
+
+      <div class="order-cta">
+        <button class="btn btn-gold btn-lg js-order" data-i18n="order.btn">Start Your Order</button>
+        <p class="order-hint" data-i18n="order.hint">You will be taken to our ordering system. Payments are processed there, not on this website.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COFFEE CEREMONY -->
+  <section class="section section-bone coffee" id="coffee">
+    <div class="wrap">
+      <p class="kicker" data-i18n="coffee.kicker">Buna</p>
+      <h2 class="section-title" data-i18n="coffee.title">The Coffee Ceremony</h2>
+      <p class="section-lead" data-i18n="coffee.lead">Coffee is not served here. It is performed — roasted, brewed and poured in front of you, in three rounds that each mean something different.</p>
+
+      <div class="grid-3 rounds">
+        <article class="round reveal">
+          <span class="round-name">Abol</span>
+          <p data-i18n="c1.d">The first and strongest round. The one that wakes the room and opens the conversation.</p>
+        </article>
+        <article class="round reveal">
+          <span class="round-name">Tona</span>
+          <p data-i18n="c2.d">The second round, softer. The one where people stop being polite and start being honest.</p>
+        </article>
+        <article class="round reveal">
+          <span class="round-name">Baraka</span>
+          <p data-i18n="c3.d">The third round — the blessing. You stay for this one.</p>
+        </article>
+      </div>
+
+      <p class="coffee-note" data-i18n="coffee.note">Available by reservation and as an add-on to a shared platter. Ask us — we will not rush it.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-bone gallery" id="gallery">
+    <div class="wrap">
+      <p class="kicker" data-i18n="gallery.kicker">Photography</p>
+      <h2 class="section-title" data-i18n="gallery.title">The room, the platter, the pour</h2>
+      <div class="gallery-grid">
+        <figure class="frame f1"><span>IMAGE</span></figure>
+        <figure class="frame f2"><span>IMAGE</span></figure>
+        <figure class="frame f3"><span>IMAGE</span></figure>
+        <figure class="frame f4"><span>IMAGE</span></figure>
+        <figure class="frame f5"><span>IMAGE</span></figure>
+        <figure class="frame f6"><span>IMAGE</span></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section visit" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="kicker" data-i18n="visit.kicker">Find us</p>
+        <h2 class="section-title" data-i18n="visit.title">Visit</h2>
+
+        <dl class="facts">
+          <dt data-i18n="visit.addr.l">Address</dt>
+          <dd><span data-i18n="visit.addr.v">Street &amp; number, 40xx Basel</span></dd>
+
+          <dt data-i18n="visit.phone.l">Phone</dt>
+          <dd><a href="tel:+41000000000" data-i18n="visit.phone.v">+41 00 000 00 00</a></dd>
+
+          <dt data-i18n="visit.hours.l">Hours</dt>
+          <dd>
+            <table class="hours">
+              <tr><th data-i18n="visit.d1">Monday</th><td data-i18n="visit.closed">Closed</td></tr>
+              <tr><th data-i18n="visit.d2">Tuesday – Thursday</th><td>17:00 – 22:00</td></tr>
+              <tr><th data-i18n="visit.d3">Friday – Saturday</th><td>17:00 – 23:00</td></tr>
+              <tr><th data-i18n="visit.d4">Sunday</th><td>12:00 – 21:00</td></tr>
+            </table>
+          </dd>
+        </dl>
+      </div>
+
+      <div class="map-wrap">
+        <iframe
+          title="Lalibela Basel location"
+          src="https://www.google.com/maps?q=Lalibela+Basel&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section class="section reserve" id="reserve">
+    <div class="wrap reserve-wrap">
+      <p class="kicker" data-i18n="reserve.kicker">Reservations</p>
+      <h2 class="section-title" data-i18n="reserve.title">Book a table</h2>
+      <p class="section-lead" data-i18n="reserve.text">Tell us when and how many. We will confirm by phone or email within the day.</p>
+
+      <form class="form" id="reserve-form" novalidate>
+        <div class="field">
+          <label for="r-name" data-i18n="reserve.name">Name</label>
+          <input id="r-name" name="name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="r-phone" data-i18n="reserve.phone">Phone</label>
+          <input id="r-phone" name="phone" type="tel" required>
+        </div>
+        <div class="field">
+          <label for="r-party" data-i18n="reserve.party">Guests</label>
+          <input id="r-party" name="party" type="number" min="1" max="20" value="2" required>
+        </div>
+        <div class="field">
+          <label for="r-date" data-i18n="reserve.date">Date</label>
+          <input id="r-date" name="date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="r-time" data-i18n="reserve.time">Time</label>
+          <input id="r-time" name="time" type="time" required>
+        </div>
+        <div class="field field-wide">
+          <label for="r-notes" data-i18n="reserve.notes">Coffee ceremony, dietary notes</label>
+          <textarea id="r-notes" name="notes" rows="3"></textarea>
+        </div>
+        <button class="btn btn-primary btn-lg" type="submit" data-i18n="reserve.submit">Send request</button>
+        <p class="form-note" data-i18n="reserve.note">This opens your email client with the request pre-filled.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <span class="brand-name">Lalibela</span>
+      <p class="footer-tag" data-i18n="footer.tag">Ethiopian kitchen · Basel</p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.contact">Contact</h4>
+      <p><span data-i18n="visit.addr.v">Street &amp; number, 40xx Basel</span></p>
+      <p><a href="tel:+41000000000">+41 00 000 00 00</a></p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.follow">Follow</h4>
+      <p class="social">
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">Facebook</a>
+      </p>
+    </div>
+    <div class="footer-right">
+      <p data-i18n="footer.rights">© <span id="year"></span> Lalibela Basel</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
